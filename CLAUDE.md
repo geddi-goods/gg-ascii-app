@@ -16,7 +16,7 @@ ASCII Animator is a single-file web app that turns images or video into animated
 - **This folder is the source of truth:** `~/Library/CloudStorage/Dropbox/_GEDDI GOODS/web apps/Code/gg-ascii-app`
   - `index.html` is the app (last known version **v1.0.22**). Edit it directly, and keep the name `index.html`.
   - `.gitignore` keeps `.DS_Store` out of git.
-- **Git:** linked to `https://github.com/geddi-goods/ascii-app`, branch `main`. The repo's last commit (2026-11-27) holds an older version. The newer file was copied in on 2026-12-11 and needs committing and pushing.
+- **Git:** linked to `https://github.com/geddi-goods/gg-ascii-app`, branch `main` (switched from the older `geddi-goods/ascii-app` repo on 2026-12-11).
 - **Deploy:** not on Vercel yet. Import the repo in Vercel (Framework "Other", no build command), then record the live URL here. It was on Netlify before.
 - **Old project files:** `Dropbox/_CLAUDE/Old projects/1 ASCII animation web app builder` (`summary.md`, `transcript.md`).
 
